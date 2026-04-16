@@ -1,0 +1,3 @@
+Type of scraper: function
+Attempting to call scraper directly...
+❌ Direct call failed: scraper.getSubtitles is not a function

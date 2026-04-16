@@ -1,0 +1,7 @@
+Testing strategies for Known Good Video ID: 86EyV3CeMiM
+
+--- Strategy 1: youtube-transcript ---
+❌ Failed: [YoutubeTranscript] 🚨 Transcript is disabled on this video (https://www.youtube.com/watch?v=86EyV3CeMiM)
+
+--- Strategy 2: youtube-transcript-plus ---
+❌ Failed: No transcripts are available for the video with ID "86EyV3CeMiM". This may be because the video does not have captions or the captions are not accessible.

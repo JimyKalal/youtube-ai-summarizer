@@ -1,0 +1,4 @@
+Instantiating scraper class...
+Instance created.
+Instance keys: 
+Prototype keys: constructor, getLink, scrap

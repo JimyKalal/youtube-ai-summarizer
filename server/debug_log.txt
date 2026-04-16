@@ -1,0 +1,12 @@
+Testing strategies for Video ID: oNPJN4z8FnM
+
+--- Strategy 1: youtube-transcript ---
+❌ Failed: [YoutubeTranscript] 🚨 Transcript is disabled on this video (https://www.youtube.com/watch?v=oNPJN4z8FnM)
+
+--- Strategy 2: youtube-transcript-plus ---
+❌ Failed: No transcripts are available for the video with ID "oNPJN4z8FnM". This may be because the video does not have captions or the captions are not accessible.
+
+--- Strategy 3: youtube-caption-scraper ---
+Scraper type: function
+Method A failed: scraper.getSubtitles is not a function
+Method B failed: instance.getSubtitles is not a function

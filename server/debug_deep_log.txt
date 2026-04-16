@@ -1,0 +1,6 @@
+Testing deep fetch for: https://www.youtube.com/watch?v=a83mfwd_6nU
+Create Status: Success
+Type: object
+Is Array: true
+Length: 0
+Transcript is empty array or null.
